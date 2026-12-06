@@ -1,0 +1,12 @@
+{
+  "name": "spec-author",
+  "owner": { "name": "Bob Smith" },
+  "description": "Spec Author, a Claude Code skill that writes PRDs, ADRs and execution specs grounded in your repo.",
+  "plugins": [
+    {
+      "name": "spec-author",
+      "source": "./",
+      "description": "Writes and maintains PRDs, ADRs and file-level execution specs from your actual code. Asks before it guesses, and can publish a review page."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "spec-author",
+  "version": "1.0.0",
+  "description": "Writes and maintains planning documents: PRDs with testable success criteria, ADRs with real alternatives and trade-offs, and ordered, file-level execution specs. Grounds every doc in the repo, asks before it guesses, and publishes a shareable HTML review page when the session can.",
+  "author": { "name": "Bob Smith" },
+  "repository": "https://github.com/b00y0h/spec-author",
+  "license": "MIT",
+  "keywords": ["prd", "adr", "spec", "planning", "documentation"]
+}
